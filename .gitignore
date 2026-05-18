@@ -1,0 +1,18 @@
+# Rust
+/caa-swisslock/target/
+**/*.rs.bk
+
+# Local test data
+/caa-swisslock/test_data/
+
+# Server secret keys (generate locally with `server_init`)
+/caa-swisslock/server_keys.json
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Fichier de consigne
+/mini_project_2526.pdf
